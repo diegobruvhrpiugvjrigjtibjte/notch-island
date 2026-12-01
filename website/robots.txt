@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://notch-island.pages.dev/sitemap.xml
+Sitemap: https://notch-island.vaultsemplice.com/sitemap.xml
